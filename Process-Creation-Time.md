@@ -13,7 +13,7 @@ Processors
 
 -> Multiple processors
 
--> Mulitple machines
+-> Multiple machines
 
 
 Memory
