@@ -16,7 +16,7 @@
 1. [Memory Contention](https://github.com/Bonu/parallelprogrammingcs471/wiki/Memory-Contention)
 2. Excessive Sequential Code
 3. [Process Creation Time](https://github.com/Bonu/parallelprogrammingcs471/wiki/Process-Creation-Time)
-4. Communication Delay
+4. [Communication Delay](https://github.com/Bonu/parallelprogrammingcs471/wiki/Communication-Delay)
 5. Synchronization Delay
 6. Load Imbalance
 
