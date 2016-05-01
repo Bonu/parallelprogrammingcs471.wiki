@@ -22,8 +22,7 @@ Processors
 
 Memory
 
--> Cache
-
+-> Cache.
 -> RAM
 
 -> Secondary
