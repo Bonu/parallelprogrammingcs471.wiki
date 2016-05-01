@@ -3,30 +3,3 @@ If the process creation time is more than the execution time then need to consid
 
 This overhead time must be considered while creating the parallel process.
 
-Hardware:
-
-Processors
-
--> Single machine, single processor
-
--> Single machine, muti-core processors
-
--> Multiple processors
-
--> Multiple machines
-
-
-Memory
-
--> Cache
-
--> RAM
-
--> Secondary
-
-
-Communication
-
--> Bus
-
--> Network
