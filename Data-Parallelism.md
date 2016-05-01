@@ -1,0 +1,1 @@
+If there is situation where the same type of processing is used on different data, then data can be split as blocks and give to multiple processors for processing in parallel.
