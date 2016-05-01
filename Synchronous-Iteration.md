@@ -1,0 +1,1 @@
+Each processor performs the same iterative computation on a different portion of data. The processors must be synchronized at the end of each iteration. This ensures that no processor is permitted to star the next iteration until all the other processors have finished the previous iteration.
