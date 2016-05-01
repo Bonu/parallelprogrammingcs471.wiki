@@ -9,3 +9,5 @@ Table of Contents
 
 ##### References:
 [The Art of Parallel Programming](http://www.amazon.com/Art-Parallel-Programming-Second/dp/1595408398) by Dr. Bruce Lester
+
+Note: This wiki is for summarizing my understanding about parallel programming course.
