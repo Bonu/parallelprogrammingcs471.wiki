@@ -29,6 +29,9 @@ Communication
 1. Bus
 2. Network
 
+What is meant by Granularity ?
+
+Granularity is the amount of real work in the parallel task. If granularity is too fine, then performance can suffer from communication overhead. If granularity is too coarse, then performance can suffer from load imbalance. The goal is to determine the right granularity (usually larger is better) for parallel tasks, while avoiding load imbalance and communication overhead to achieve the best performance.
 
 Notes: 
 
@@ -39,5 +42,7 @@ Notes:
 
 ##### References:
 [The Art of Parallel Programming](http://www.amazon.com/Art-Parallel-Programming-Second/dp/1595408398) by Dr. Bruce Lester
+
+[granularity and parallel performance](https://software.intel.com/en-us/articles/granularity-and-parallel-performance)
 
 Note: This wiki is for summarizing my understanding about parallel programming course.
