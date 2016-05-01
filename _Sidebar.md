@@ -13,7 +13,7 @@
 
 ##### Issues in parallel programming
 
-1. Memory contention
+1. [Memory Contention](https://github.com/Bonu/parallelprogrammingcs471/wiki/Memory-Contention)
 2. Excessive Sequential Code
 3. Process Creation Time
 4. Communication Delay
