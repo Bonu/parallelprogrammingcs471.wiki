@@ -10,29 +10,22 @@ Table of Contents
 Hardware:
 
 Processors
-
--> Single machine, single processor
-
--> Single machine, muti-core processors
-
--> Multiple processors
-
--> Multiple machines
+1. Single machine, single processor
+2. Single machine, muti-core processors
+3. Multiple processors
+4. Multiple machines
 
 
 Memory
-
--> Cache.
--> RAM
-
--> Secondary
+1. Cache.
+2. RAM
+3. Secondary
 
 
 Communication
 
--> Bus
-
--> Network
+1. Bus
+2. Network
 
 
 Notes: 
