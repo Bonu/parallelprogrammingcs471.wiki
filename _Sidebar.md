@@ -1,5 +1,6 @@
 #### Parallel Programming
 
+[Home](https://github.com/Bonu/parallelprogrammingcs471/wiki)
 ##### Techniques:
 
 1. [Data Parallelism](https://github.com/Bonu/parallelprogrammingcs471/wiki/Data-Parallelism)
