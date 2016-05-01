@@ -1,20 +1,21 @@
 Parallel Programming
 
 Techniques:
-Data Parallelism
-Data Partitioning
-Relaxed Algorithms
-Synchronous Iteration
-Replicated Workers
-Pipelined Computation
+
+1. Data Parallelism
+2. Data Partitioning
+3. Relaxed Algorithms
+4. Synchronous Iteration
+5. Replicated Workers
+6. Pipelined Computation
 
 
 Issues in parallel programming
 
-Memory contention
-Excessive Sequential Code
-Process Creation Time
-Communication Delay
-Synchronization Delay
-Load Imbalance
+1. Memory contention
+2. Excessive Sequential Code
+3. Process Creation Time
+4. Communication Delay
+5. Synchronization Delay
+6. Load Imbalance
 
