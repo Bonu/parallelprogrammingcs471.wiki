@@ -5,7 +5,7 @@ Techniques:
 1. [Data Parallelism](https://github.com/Bonu/parallelprogrammingcs471/wiki/Data-Parallelism)
 2. Data Partitioning
 3. Relaxed Algorithms
-4. Synchronous Iteration
+4. [Synchronous Iteration](https://github.com/Bonu/parallelprogrammingcs471/wiki/Synchronous-Iteration)
 5. Replicated Workers
 6. Pipelined Computation
 
