@@ -1,0 +1,1 @@
+When parallel processes synchronize, it means that one process may be forced to wait for the other. In some parallel programs, the resultant delays may cause performance bottlenecks and a reduction in overall speedup.
