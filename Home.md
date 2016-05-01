@@ -32,6 +32,7 @@ Memory
 Communication
 
 -> Bus
+
 -> Network
 
 
