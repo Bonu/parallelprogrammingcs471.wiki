@@ -10,14 +10,16 @@ Table of Contents
 Hardware:
 
 Processors
-1. Single machine, single processor...
+
+1. Single machine, single processor
 2. Single machine, muti-core processors
 3. Multiple processors
 4. Multiple machines
 
 
 Memory
-1. Cache.
+
+1. Cache
 2. RAM
 3. Secondary
 
