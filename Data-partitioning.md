@@ -1,0 +1,1 @@
+Special type of data parallelism where data space is naturally partitioned into adjacent regions, each of which is operated in parallel by different processors
