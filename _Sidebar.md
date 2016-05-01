@@ -2,7 +2,7 @@ Parallel Programming
 
 Techniques:
 
-1. Data Parallelism
+1. [Data Parallelism]()
 2. Data Partitioning
 3. Relaxed Algorithms
 4. Synchronous Iteration
