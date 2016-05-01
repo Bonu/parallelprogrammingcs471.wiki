@@ -1,0 +1,1 @@
+Each parallel process computes in a self-sufficient manner with no synchronization or communication between processes. 
