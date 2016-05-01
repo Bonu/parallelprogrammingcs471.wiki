@@ -1,16 +1,16 @@
-Parallel Programming
+#### Parallel Programming
 
-Techniques:
+##### Techniques:
 
 1. [Data Parallelism](https://github.com/Bonu/parallelprogrammingcs471/wiki/Data-Parallelism)
-2. Data Partitioning
+2. [Data Partitioning](https://github.com/Bonu/parallelprogrammingcs471/wiki/Data-partitioning)
 3. [Relaxed Algorithms](https://github.com/Bonu/parallelprogrammingcs471/wiki/Relaxed-algorithms)
 4. [Synchronous Iteration](https://github.com/Bonu/parallelprogrammingcs471/wiki/Synchronous-Iteration)
 5. Replicated Workers
 6. Pipelined Computation
 
 
-Issues in parallel programming
+##### Issues in parallel programming
 
 1. Memory contention
 2. Excessive Sequential Code
