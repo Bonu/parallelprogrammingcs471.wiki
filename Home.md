@@ -36,6 +36,12 @@ Communication
 -> Network
 
 
+Notes: 
+
+1. Memory contention happens only when there is shared memory as in multiprocessors.
+2. Communication delay happens only multi-computers
+
+
 
 ##### References:
 [The Art of Parallel Programming](http://www.amazon.com/Art-Parallel-Programming-Second/dp/1595408398) by Dr. Bruce Lester
