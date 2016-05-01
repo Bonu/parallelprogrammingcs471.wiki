@@ -1,0 +1,1 @@
+This occurs only in multi computers because of the processors interact with each other through message-passing communication. In some cases, the communication between two processors may involve forwarding by many intermediate processors in the communication network. The resultant communication delays may severely degrade the performance of some parallel algorithms.
